@@ -1,5 +1,124 @@
 [
   {
+    "slug": "balishumuyuan",
+    "title": "巴黎圣母院",
+    "author": "雨果",
+    "tagline": "五十九章读完圣母院钟声下的美丑与命运",
+    "genres": ["外国文学", "小说", "经典"],
+    "readingMinutes": 34,
+    "readingModes": [
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 3 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 6 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 34 }
+    ],
+    "chapterCount": 59,
+    "coverTone": "stone",
+    "publishedAt": "2026-08-30",
+    "status": "published"
+  },
+  {
+    "slug": "fuhuo",
+    "title": "复活",
+    "author": "列夫·托尔斯泰",
+    "tagline": "一个贵族的忏悔如何唤醒良知，一场流放如何成就灵魂的新生",
+    "genres": ["外国文学", "小说", "经典"],
+    "readingMinutes": 113,
+    "readingModes": [
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 8 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 15 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 113 }
+    ],
+    "chapterCount": 129,
+    "coverTone": "indigo",
+    "publishedAt": "2026-08-30",
+    "status": "published"
+  },
+  {
+    "slug": "jane",
+    "title": "简·爱",
+    "author": "夏洛蒂·勃朗特",
+    "tagline": "三十八章孤女简·爱的自尊、爱与成长",
+    "genres": ["外国文学", "小说", "经典", "爱情"],
+    "readingMinutes": 7,
+    "readingModes": [
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 2 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 2 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 7 }
+    ],
+    "chapterCount": 38,
+    "coverTone": "charcoal",
+    "publishedAt": "2026-08-22",
+    "status": "published"
+  },
+  {
+    "slug": "liaobuqidegaitibi",
+    "title": "了不起的盖茨比",
+    "author": "菲茨杰拉德",
+    "tagline": "一桩美国梦的华丽破碎，一场绿光下的徒劳守望",
+    "genres": ["外国文学", "小说", "经典", "美国文学"],
+    "readingMinutes": 5,
+    "readingModes": [
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 1 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 1 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 5 }
+    ],
+    "chapterCount": 9,
+    "coverTone": "midnight",
+    "publishedAt": "2026-08-22",
+    "status": "published"
+  },
+  {
+    "slug": "baijing",
+    "title": "白鲸",
+    "author": "赫尔曼·梅尔维尔",
+    "tagline": "偏执船长追猎夺腿白鲸，一场横跨大洋的航程以全船覆没收场",
+    "genres": ["外国文学", "小说", "经典", "冒险"],
+    "readingMinutes": 55,
+    "readingModes": [
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 1 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 3 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 55 }
+    ],
+    "chapterCount": 136,
+    "coverTone": "ocean",
+    "publishedAt": "2026-08-18",
+    "status": "published"
+  },
+  {
+    "slug": "belami",
+    "title": "漂亮朋友",
+    "author": "居伊·德·莫泊桑",
+    "tagline": "穷军人借美貌与野心钻营巴黎报界，把情场与权术炼成通天阶梯",
+    "genres": ["外国文学", "小说", "经典", "社会"],
+    "readingMinutes": 10,
+    "readingModes": [
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 1 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 2 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 10 }
+    ],
+    "chapterCount": 18,
+    "coverTone": "charcoal",
+    "publishedAt": "2026-08-18",
+    "status": "published"
+  },
+  {
+    "slug": "lubinxun",
+    "title": "鲁滨逊漂流记",
+    "author": "丹尼尔·笛福",
+    "tagline": "流落荒岛二十八年，用双手与信仰在绝境中重建文明",
+    "genres": ["外国文学", "小说", "经典", "冒险"],
+    "readingMinutes": 8,
+    "readingModes": [
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 1 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 3 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 8 }
+    ],
+    "chapterCount": 20,
+    "coverTone": "sand",
+    "publishedAt": "2026-08-18",
+    "status": "published"
+  },
+  {
     "slug": "erziyuqingren",
     "title": "儿子与情人",
     "author": "D.H.劳伦斯",
@@ -1176,15 +1295,15 @@
     "slug": "chahuanv",
     "title": "茶花女",
     "author": "小仲马",
-    "tagline": "一段凄美的悲剧爱情",
-    "genres": ["古典小说", "爱情"],
-    "readingMinutes": 2,
+    "tagline": "她为他的家名牺牲了一切，却被当作贪图奢华而遭报复",
+    "genres": ["外国文学", "小说", "经典", "爱情"],
+    "readingMinutes": 33,
     "readingModes": [
-      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 1 },
-      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 1 },
-      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 2 }
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 3 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 6 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 33 }
     ],
-    "chapterCount": 1,
+    "chapterCount": 27,
     "coverTone": "rose",
     "publishedAt": "2026-07-20",
     "status": "published"
@@ -1330,15 +1449,15 @@
     "slug": "zuiyufa",
     "title": "罪与罚",
     "author": "费奥多尔·陀思妥耶夫斯基",
-    "tagline": "他以为非凡人可以跨越道德，真正的惩罚却从杀人后开始",
-    "genres": ["近代小说", "心理", "经典"],
-    "readingMinutes": 5,
+    "tagline": "他以为不平凡的人可以跨越道德，真正的惩罚却从杀人之后才开始",
+    "genres": ["外国文学", "小说", "经典", "心理"],
+    "readingMinutes": 48,
     "readingModes": [
-      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 1 },
-      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 1 },
-      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 5 }
+      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 3 },
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 7 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 48 }
     ],
-    "chapterCount": 5,
+    "chapterCount": 41,
     "coverTone": "midnight",
     "publishedAt": "2026-07-20",
     "status": "published"
@@ -1509,23 +1628,6 @@
       { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 14 }
     ],
     "chapterCount": 34,
-    "coverTone": "heather",
-    "publishedAt": "2026-07-15",
-    "status": "published"
-  },
-  {
-    "slug": "jane",
-    "title": "简·爱",
-    "author": "夏洛蒂·勃朗特",
-    "tagline": "不漂亮、没地位、没钱——但她的尊严从不打折",
-    "genres": ["古典小说", "爱情", "经典"],
-    "readingMinutes": 3,
-    "readingModes": [
-      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 2 },
-      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 1 },
-      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 3 }
-    ],
-    "chapterCount": 5,
     "coverTone": "heather",
     "publishedAt": "2026-07-15",
     "status": "published"
@@ -1909,15 +2011,15 @@
     "slug": "ydqc",
     "title": "远大前程",
     "author": "查尔斯·狄更斯",
-    "tagline": "他的前程来自一个逃犯的钱——真相大白后，他才真正长大",
-    "genres": ["古典小说", "成长", "经典"],
-    "readingMinutes": 3,
+    "tagline": "他的前程来自一个逃犯的钱，真相大白后才真正长大",
+    "genres": ["外国文学", "小说", "经典", "成长"],
+    "readingMinutes": 59,
     "readingModes": [
       { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 2 },
-      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 1 },
-      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 3 }
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 7 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 59 }
     ],
-    "chapterCount": 4,
+    "chapterCount": 59,
     "coverTone": "teal",
     "publishedAt": "2026-07-15",
     "status": "published"
@@ -1960,15 +2062,15 @@
     "slug": "yswy",
     "title": "源氏物语",
     "author": "紫式部",
-    "tagline": "他追逐了一辈子的东西叫\"不可能之爱\"——正因为得不到，他才那么想要",
-    "genres": ["古典小说", "爱情", "经典"],
-    "readingMinutes": 3,
+    "tagline": "五十五帖，从桐壶更衣之死到宇治川畔那封不肯相认的信",
+    "genres": ["日本文学", "古典小说", "爱情", "经典"],
+    "readingMinutes": 52,
     "readingModes": [
       { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 2 },
-      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 1 },
-      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 3 }
+      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 7 },
+      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 52 }
     ],
-    "chapterCount": 6,
+    "chapterCount": 55,
     "coverTone": "plum",
     "publishedAt": "2026-07-15",
     "status": "published"
@@ -2042,23 +2144,6 @@
     "status": "published"
   },
   {
-    "slug": "balishumuyuan",
-    "title": "巴黎圣母院",
-    "author": "雨果",
-    "tagline": "圣母院钟楼里的一段美与罪的纠葛",
-    "genres": ["外国文学", "小说", "经典"],
-    "readingMinutes": 5,
-    "readingModes": [
-      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 2 },
-      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 2 },
-      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 5 }
-    ],
-    "chapterCount": 1,
-    "coverTone": "cinnabar",
-    "publishedAt": "2026-07-14",
-    "status": "published"
-  },
-  {
     "slug": "beicanshijie",
     "title": "悲惨世界",
     "author": "雨果",
@@ -2106,23 +2191,6 @@
     ],
     "chapterCount": 65,
     "coverTone": "sand",
-    "publishedAt": "2026-07-14",
-    "status": "published"
-  },
-  {
-    "slug": "fuhuo",
-    "title": "复活",
-    "author": "列夫·托尔斯泰",
-    "tagline": "一章读完聂赫留道夫与玛丝洛娃的灵魂复活",
-    "genres": ["外国文学", "小说", "经典"],
-    "readingMinutes": 4,
-    "readingModes": [
-      { "id": "overview", "file": "00-overview.md", "title": "全书速览", "readingMinutes": 1 },
-      { "id": "journey", "file": "10-route.md", "title": "故事路线", "readingMinutes": 1 },
-      { "id": "complete", "file": "20-full.md", "title": "完整梗概", "readingMinutes": 4 }
-    ],
-    "chapterCount": 1,
-    "coverTone": "jade",
     "publishedAt": "2026-07-14",
     "status": "published"
   },
