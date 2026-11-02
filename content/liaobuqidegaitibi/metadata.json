@@ -1,0 +1,33 @@
+{
+  "slug": "liaobuqidegaitibi",
+  "title": "了不起的盖茨比",
+  "author": "菲茨杰拉德",
+  "era": "20世纪美国",
+  "subtitle": "一桩美国梦的华丽破碎，一场绿光下的徒劳守望",
+  "description": "盖茨比以数年奢靡守望旧情人黛西，却在阶级鸿沟与现实冷酷中梦碎人亡；借尼克的眼睛，照见一九二〇年代长岛上爱情、财富与“美国梦”的虚妄与幻灭。",
+  "genres": ["外国文学", "小说", "经典", "美国文学"],
+  "readingMinutes": 5,
+  "chapterCount": 9,
+  "coverTone": "midnight",
+  "publishedAt": "2026-08-22",
+  "readingModes": [
+    {
+      "id": "overview",
+      "file": "00-overview.md",
+      "title": "全书速览",
+      "readingMinutes": 1
+    },
+    {
+      "id": "journey",
+      "file": "10-route.md",
+      "title": "故事路线",
+      "readingMinutes": 1
+    },
+    {
+      "id": "complete",
+      "file": "20-full.md",
+      "title": "完整梗概",
+      "readingMinutes": 5
+    }
+  ]
+}

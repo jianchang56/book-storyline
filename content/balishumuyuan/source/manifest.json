@@ -1,0 +1,541 @@
+{
+  "schema_version": 1,
+  "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+  "source_type": "md",
+  "chapter_detection": "text-headings",
+  "generated_at": "2026-08-22T08:48:44.548252+00:00",
+  "chapter_count": 59,
+  "chapters": [
+    {
+      "index": 1,
+      "title": "第1章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0001.md",
+      "characters": 30267,
+      "sha256": "205e2693b73c82fa5cd51ac5dccdaa2252473ff25a430129d59a9a96df9cb907",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 2,
+      "title": "第2章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0002.md",
+      "characters": 18991,
+      "sha256": "a7de3f4394088f8261c985af3b36387d2f6c98b71b982f651d2559d514d77129",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 3,
+      "title": "第3章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0003.md",
+      "characters": 14340,
+      "sha256": "6378175c98d932af7a9f340bc99f5ea0bc52a89c2ac5bcb82af175766a816463",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 4,
+      "title": "第4章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0004.md",
+      "characters": 19093,
+      "sha256": "52b31312e390f4699d98237322b1e5fb8a92038ce2a5559b6d22a4de7eb197c2",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 5,
+      "title": "第5章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0005.md",
+      "characters": 13834,
+      "sha256": "dc9e0c8d603f6fa4cb88d9e721272b39b304b3d4413543994014bf4327648ff2",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 6,
+      "title": "第6章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0006.md",
+      "characters": 4278,
+      "sha256": "81844fe517aee692f68a4aebd75a9c033eddf6efbf414f3f8b2a814dd9d7c4d4",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 7,
+      "title": "第7章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0007.md",
+      "characters": 5706,
+      "sha256": "90a2d60c633e644e2dc008b8498cdcf83c76e88cd3476a845b9bb0150700e4cd",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 8,
+      "title": "第8章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0008.md",
+      "characters": 4943,
+      "sha256": "d988b4fa129f3ee3820e75de6e400bf6377e042b8a29dced0552111fe1681637",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 9,
+      "title": "第9章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0009.md",
+      "characters": 19836,
+      "sha256": "67f1619dbc7f35e91252840461b450634daab0965b8a4c053fcc0aa407ec1828",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 10,
+      "title": "第10章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0010.md",
+      "characters": 8886,
+      "sha256": "52ba39d79c999052e957934e098ac2060c11504eca7129f2abeb85ea2e7f8462",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 11,
+      "title": "第11章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0011.md",
+      "characters": 4486,
+      "sha256": "c6ad6b09aaf79f8f6714d9c084d98aed112975249a59b8fd07fd550fd8c2f512",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 12,
+      "title": "第12章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0012.md",
+      "characters": 38848,
+      "sha256": "80e1a70b6d9ba7e2f8ea423b585a3ad8a0e50f3813f794a0390606cc23eb920d",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 13,
+      "title": "第13章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0013.md",
+      "characters": 18625,
+      "sha256": "e4160446ee5559f710a55146632149d5c1afe0ea2eae578e0f096f713e286c2e",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 14,
+      "title": "第14章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0014.md",
+      "characters": 18473,
+      "sha256": "8bed25c095cf8f2b03a58b9692c3253c2b1a6f3ab9fd4f26b47ee6d7e9116d6f",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 15,
+      "title": "第15章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0015.md",
+      "characters": 55268,
+      "sha256": "66a710d93a70471ae09dfe55fca543057e8a1e189571ed232ee2dd273085606d",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 16,
+      "title": "第16章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0016.md",
+      "characters": 7367,
+      "sha256": "100f75215a9f263deac45f4082cc72b91f6b5a0ec43643afc210787f18be705e",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 17,
+      "title": "第17章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0017.md",
+      "characters": 11068,
+      "sha256": "1c0f27ef83fb13efaf64d9f4d283a5e5b6e8be4365e7307a7a78f9c26bfe6679",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 18,
+      "title": "第18章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0018.md",
+      "characters": 16180,
+      "sha256": "84b0b19457dc7454fe961d9da1def0f6e75db89edeef2470c2134eff24a2e377",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 19,
+      "title": "第19章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0019.md",
+      "characters": 2492,
+      "sha256": "2b4984298379c2f6b739d23a0fa7a4aa9040e9f42c5e0e17b905a2fb75783bfd",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 20,
+      "title": "第20章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0020.md",
+      "characters": 14283,
+      "sha256": "c7a8b98c14c5fd3ae3db3c0dda20c4aa7ef3428d7b83a406b60fb59cbc7f89da",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 21,
+      "title": "第21章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0021.md",
+      "characters": 1708,
+      "sha256": "abf4bc6432f1cbe7e1e332eace01c08595e851a8aaeccef07e1814fa4294b1a6",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 22,
+      "title": "第22章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0022.md",
+      "characters": 20737,
+      "sha256": "188ccdf247f4f65c2666affde30260a01346297c5acbd7ad371162d4739e729a",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 23,
+      "title": "第23章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0023.md",
+      "characters": 33314,
+      "sha256": "00a04caa6d2dcd0fba400a39210ea71fdf52a4bad9b6f207d9774e41f5cf5813",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 24,
+      "title": "第24章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0024.md",
+      "characters": 23296,
+      "sha256": "f2d7930ee24e9d0c6dd39030510e6761a9c6f86769977a0ae3e0054c5908031e",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 25,
+      "title": "第25章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0025.md",
+      "characters": 9151,
+      "sha256": "bae2a630f04ad94ba33a263527a3a57f4e1fdfecc412181271f97149cafbe227",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 26,
+      "title": "第26章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0026.md",
+      "characters": 43525,
+      "sha256": "f622af531c6c6ed4657a4ac00353e47a87db0ce710da7c3eac025c10859b6a13",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 27,
+      "title": "第27章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0027.md",
+      "characters": 19471,
+      "sha256": "0ec3466b48fc71b7caa8a9fccafac86aaf7f4df0a496a65f9c71132a7b8f17da",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 28,
+      "title": "第28章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0028.md",
+      "characters": 1304,
+      "sha256": "868ca5ebc356772b09d3e1d9539e8e75057595f350836bd5f0b83c5d916ccdaf",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 29,
+      "title": "第29章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0029.md",
+      "characters": 30188,
+      "sha256": "9cdb3361d2e462dabdd3504a3241e4c9439dca806973515cf25fdff265f2c94b",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 30,
+      "title": "第30章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0030.md",
+      "characters": 19047,
+      "sha256": "5ca2d02fc291ece314ba3b64d7e247cf5af2a9c6c18262968c9dabe6095814c4",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 31,
+      "title": "第31章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0031.md",
+      "characters": 5058,
+      "sha256": "49d70b788edfc08925517a2363c968032e375253c9019ee9f4e82769c19447bc",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 32,
+      "title": "第32章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0032.md",
+      "characters": 27667,
+      "sha256": "6be478f1d0ec066d75acd1b392a4a7737c05ec7bec85c432caa8bc3bd45ff8ce",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 33,
+      "title": "第33章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0033.md",
+      "characters": 11895,
+      "sha256": "b8ed0330c2ad2a26e41161b7a19ed824cdfb1083ec1e3a306071dfff36cef131",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 34,
+      "title": "第34章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0034.md",
+      "characters": 8295,
+      "sha256": "492986a8708983ed8c5cb6b754c764c76f254425e4da97f98023c2d8d29b58d3",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 35,
+      "title": "第35章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0035.md",
+      "characters": 15743,
+      "sha256": "70dc51b3a607778199250e5fca31abec598ff6c7bbedbb5b2b7d36a53896b562",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 36,
+      "title": "第36章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0036.md",
+      "characters": 16569,
+      "sha256": "c551f9a8ff868531bb2752d94a863a6b2141120d154fada91fa35fa0966a5cb8",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 37,
+      "title": "第37章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0037.md",
+      "characters": 19441,
+      "sha256": "4ad2df2743c692ebb1daf53c978e8fef7da02c4adc8910d1b2b59e3e9386a5f8",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 38,
+      "title": "第38章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0038.md",
+      "characters": 9567,
+      "sha256": "ecb9d0ce990c899bc237bed29f9ac0d3cb839e32bbdd48615687c46e5e93dc48",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 39,
+      "title": "第39章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0039.md",
+      "characters": 6135,
+      "sha256": "ee0fde7ec0181d6b45b206ed2d112fc3657a790d8b06f8ab978362f2b6a79232",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 40,
+      "title": "第40章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0040.md",
+      "characters": 29531,
+      "sha256": "b5b11fcaab062540a6de956c0239c02416177d9d06a4c9fac75933efcb81685c",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 41,
+      "title": "第41章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0041.md",
+      "characters": 9066,
+      "sha256": "5190b4ccedd1e961af16222c459e57b8b5be960bfa60f095ab5eba4212adba8b",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 42,
+      "title": "第42章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0042.md",
+      "characters": 34263,
+      "sha256": "a9396ee107212f1e61a3fb8d04f0f27bffda832302597f8156edb904a45b8722",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 43,
+      "title": "第43章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0043.md",
+      "characters": 23857,
+      "sha256": "5b44ddb0887a4260220922b58d33aca9392061aac517a156f54bc1d4e0013a58",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 44,
+      "title": "第44章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0044.md",
+      "characters": 8379,
+      "sha256": "93ca3cb83b896915bcc1df35d57b482806edaa0975e58e1a4c587a569a00064a",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 45,
+      "title": "第45章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0045.md",
+      "characters": 5478,
+      "sha256": "198f6be2f5b4a4ae8183b3e92c422687edd0e438c49154a3d27358e80ef33b8e",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 46,
+      "title": "第46章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0046.md",
+      "characters": 21966,
+      "sha256": "142e5855862b28e8da3b36dae3ca378226a20e5327997c82ef137deffe25030d",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 47,
+      "title": "第47章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0047.md",
+      "characters": 4181,
+      "sha256": "e251840b60c049dd4d432f3293482690b2ce97b5bfa83fd21002d9ac93ed903e",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 48,
+      "title": "第48章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0048.md",
+      "characters": 6018,
+      "sha256": "7226748d88a445a7884bf57f99934bb3c1c5dc09b8670cb114b85143c610102b",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 49,
+      "title": "第49章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0049.md",
+      "characters": 20131,
+      "sha256": "4f847006072e5e42808d3e76bd47748f032ccaa8c8f18f72e7ba046d3a18f11d",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 50,
+      "title": "第50章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0050.md",
+      "characters": 3933,
+      "sha256": "441114a882457a608b9740871afb338db75cebd3f20b14991f84f68d6e0a94c4",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 51,
+      "title": "第51章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0051.md",
+      "characters": 16140,
+      "sha256": "4b1205964d109f04f339b0fb0863a02cbab314d0ff185105a0bb5a2ae20b4e47",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 52,
+      "title": "第52章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0052.md",
+      "characters": 41634,
+      "sha256": "3732724e5c9e5b31259e9eefae54ea5cc573d184c49dba393d6bfdd76d50bf37",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 53,
+      "title": "第53章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0053.md",
+      "characters": 63153,
+      "sha256": "3ff714d60c00b2f9ea7cf8b73dee889c8f90799794c035b45d2a58331d82ec74",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 54,
+      "title": "第54章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0054.md",
+      "characters": 1733,
+      "sha256": "73e3aabff98e451beec6617545f89385fe4f3988a732953bedea3b3d351476be",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 55,
+      "title": "第55章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0055.md",
+      "characters": 4200,
+      "sha256": "9b1db81c849726ce4642b6a3d2245607c64454cc61b575030f4972abbcc23048",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 56,
+      "title": "第56章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0056.md",
+      "characters": 68271,
+      "sha256": "91c187be08cdd23d8d4b45d506c550686fd5e2a592a5ae5be89811472e37bfa3",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 57,
+      "title": "第57章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0057.md",
+      "characters": 18821,
+      "sha256": "95e9ced395fde29a1727848e05eddd009599239d8981c7352d5c0e6483c982ab",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 58,
+      "title": "第58章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0058.md",
+      "characters": 1549,
+      "sha256": "73380076f3a29db676e956ac6ca9fe306f0265b2dd3a84d8bb6cc37275b6aa98",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 59,
+      "title": "第59章",
+      "source": "D:\\jianchang56\\storyline\\output\\balishumuyuan.src.md",
+      "output_file": "chapters/0059.md",
+      "characters": 4284,
+      "sha256": "c15b602af826c2afd5bd81a03a695d099e336a5b89c9aa3fc0ccd8a9fe9cb9ae",
+      "detected_encoding": "utf-8-sig"
+    }
+  ]
+}

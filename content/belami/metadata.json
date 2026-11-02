@@ -1,0 +1,38 @@
+{
+  "slug": "belami",
+  "title": "漂亮朋友",
+  "author": "居伊·德·莫泊桑",
+  "era": "19世纪法国",
+  "subtitle": "穷军人借美貌与野心钻营巴黎报界，把情场与权术炼成通天阶梯",
+  "description": "退伍军人乔治·杜洛瓦穷困潦倒，在巴黎铁路局当小职员。偶遇旧友福雷斯蒂埃后，他凭仪表与胆量挤进《法兰西生活报》，在福雷斯蒂埃夫人代笔下发表文章，又周旋于老板瓦尔特夫妇与少妇克洛蒂尔德之间。福雷斯蒂埃病故，杜洛瓦娶了遗孀玛德莱娜，借她的才情执掌政治版、跻身名流；又暗通瓦尔特太太，利用摩洛哥债券内幕大赚，并在沃德雷克伯爵暴亡后让妻子继承百万遗产。他盯上瓦尔特之女苏珊娜，借捉奸逼退妻子、净身离婚，最终与苏珊娜私奔成婚，升任主编、挂起男爵头衔，志得意满地登顶巴黎上流社会。",
+  "genres": [
+    "外国文学",
+    "小说",
+    "经典",
+    "社会"
+  ],
+  "readingMinutes": 10,
+  "chapterCount": 18,
+  "coverTone": "charcoal",
+  "publishedAt": "2026-08-18",
+  "readingModes": [
+    {
+      "id": "overview",
+      "file": "00-overview.md",
+      "title": "全书速览",
+      "readingMinutes": 1
+    },
+    {
+      "id": "journey",
+      "file": "10-route.md",
+      "title": "故事路线",
+      "readingMinutes": 2
+    },
+    {
+      "id": "complete",
+      "file": "20-full.md",
+      "title": "完整梗概",
+      "readingMinutes": 10
+    }
+  ]
+}

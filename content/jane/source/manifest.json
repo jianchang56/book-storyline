@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+  "source_type": "md",
+  "chapter_detection": "text-headings",
+  "generated_at": "2026-08-22T08:47:11.467787+00:00",
+  "chapter_count": 38,
+  "chapters": [
+    {
+      "index": 1,
+      "title": "第1章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0001.md",
+      "characters": 10852,
+      "sha256": "f68817f4ab3411a57655e3e6783a5e12dbaa131add99277f4e614ae622d0aea1",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 2,
+      "title": "第2章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0002.md",
+      "characters": 15348,
+      "sha256": "bfc3994cfd8c5e8b83f456e003979837b90ee99b3dc59200c1e0975b11b17053",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 3,
+      "title": "第3章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0003.md",
+      "characters": 17578,
+      "sha256": "f6dc724e6ccc44a266b3773e66c82fc7bca56bd31799850841c572d0461fbae1",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 4,
+      "title": "第4章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0004.md",
+      "characters": 31943,
+      "sha256": "e6f2a1bd4eef90eae51009b871e6929210be2bf519761f2b54cce126d09155fe",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 5,
+      "title": "第5章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0005.md",
+      "characters": 27761,
+      "sha256": "809d2c68edecb63cfd56611fa50a010445182f2397b714a92450eb8036bc26f8",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 6,
+      "title": "第6章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0006.md",
+      "characters": 16024,
+      "sha256": "30b78be3c5c56d9e52fc9378d3bbb8111e11ff97e6b914cbc5094d5c6d0133f6",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 7,
+      "title": "第7章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0007.md",
+      "characters": 20117,
+      "sha256": "2866a96d6774d8c9be07ccd2f381300121da484ffa6782ecd491599bee703e8e",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 8,
+      "title": "第8章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0008.md",
+      "characters": 16526,
+      "sha256": "321581e7351e3422085afd67f101aba56f479a8b33df7020ce95e7861420b075",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 9,
+      "title": "第9章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0009.md",
+      "characters": 17772,
+      "sha256": "3e3eee88d7659cef73e358005e0852850c46e00e2c2e0bd960c4da859b99ffde",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 10,
+      "title": "第10章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0010.md",
+      "characters": 23979,
+      "sha256": "5870cb7b8e73b607da8b7c31df0b9fcd6c8ad083dd58a73bb8c387accf8a079a",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 11,
+      "title": "第11章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0011.md",
+      "characters": 35365,
+      "sha256": "83e42bfdff3e1be052e22db1eb5a4dcbcdaca6d53cb406ca91632c1b4aee6971",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 12,
+      "title": "第12章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0012.md",
+      "characters": 22935,
+      "sha256": "7262cf31e55bdc4603f35af2639d8d1e8046da09d0fe89d68d6d5df402964119",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 13,
+      "title": "第13章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0013.md",
+      "characters": 22288,
+      "sha256": "5ec7d07833e651cdb6d12fd4570427c8740a46948c3da108f6bb564fc7e0a41d",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 14,
+      "title": "第14章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0014.md",
+      "characters": 27290,
+      "sha256": "4222601541931bb42824ae50ff5abf2cfd5cdedd0baea56302f828b0f692c146",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 15,
+      "title": "第15章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0015.md",
+      "characters": 27462,
+      "sha256": "72aa05e2bbb56e09bc74577e678239ff6a3044c32249a619124d2200c8627d8e",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 16,
+      "title": "第16章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0016.md",
+      "characters": 21197,
+      "sha256": "cf8791d817d5407020e74c434b096ea81aec21b6701c7e6b455dd8a4dabab1a7",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 17,
+      "title": "第17章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0017.md",
+      "characters": 45180,
+      "sha256": "7923b44e6e2e48f51fc5f42f3d3dd29b71e2a23d17519c529be1fbc4d5e05a39",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 18,
+      "title": "第18章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0018.md",
+      "characters": 33587,
+      "sha256": "93048a59f8a7d60ea1ddd96a000c04f9c33107cfcd89a7f4f84ae016b306d051",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 19,
+      "title": "第19章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0019.md",
+      "characters": 20493,
+      "sha256": "d60d9676d8c9f9b977d9ef03b654a9aaf41e82a6f9b8d54734ea1403c6584ed4",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 20,
+      "title": "第20章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0020.md",
+      "characters": 32052,
+      "sha256": "4099a5251ddc4a6c3ed811855af89d16f764b7b95110a31e03ed497011d40019",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 21,
+      "title": "第21章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0021.md",
+      "characters": 47663,
+      "sha256": "6db8df55012c23383fba84c646d66a3d11327531f0d53be76b439478620777a4",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 22,
+      "title": "第22章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0022.md",
+      "characters": 15380,
+      "sha256": "b54da348cb849843b639fe196a13f9c5e683fd7cf79c13d1f0ff99d75d5810c0",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 23,
+      "title": "第23章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0023.md",
+      "characters": 21217,
+      "sha256": "aed1bb549af18775c7e49c5d7834af077aecab623325eeac78cf18cacaddbd58",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 24,
+      "title": "第24章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0024.md",
+      "characters": 38454,
+      "sha256": "c7cb0a4b6a32be342da6c85749b5e33445da40070b5b12543d848f5fff6e5b6b",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 25,
+      "title": "第25章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0025.md",
+      "characters": 27035,
+      "sha256": "adae3bd9936a640d19f1ed4cfd58c4a0a0e8825b5f165defa548d8837e23d4bc",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 26,
+      "title": "第26章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0026.md",
+      "characters": 23648,
+      "sha256": "357d0f03f541310be965f52e74d3b12d1d1cd512189fa63b056f4491e6b7cc68",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 27,
+      "title": "第27章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0027.md",
+      "characters": 59872,
+      "sha256": "f1ef4f660e75367a5600dd166036af86083545edf74589665c5bd6fa35c572a2",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 28,
+      "title": "第28章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0028.md",
+      "characters": 36913,
+      "sha256": "0008bf3b7a8f8f0a9b11588bab8c40255e290079b4f50249a315090d8fd9870c",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 29,
+      "title": "第29章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0029.md",
+      "characters": 24639,
+      "sha256": "01b0d9e4333d6d738dee978860dc2e4590557564b8cce489f2470b5d37c48bf0",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 30,
+      "title": "第30章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0030.md",
+      "characters": 21027,
+      "sha256": "6452dfd008b638231f2775bba8b64ac5645f91a7db2089977d016b40092f6508",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 31,
+      "title": "第31章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0031.md",
+      "characters": 16985,
+      "sha256": "4b844dc02d2f1420c149156587d51eae5b5870c27f0a1a014a2adc9f7c746b2a",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 32,
+      "title": "第32章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0032.md",
+      "characters": 25897,
+      "sha256": "695af01e9e25230baeeadc70adcc35ba5db829e0b62718362d2d35b206e18a03",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 33,
+      "title": "第33章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0033.md",
+      "characters": 26656,
+      "sha256": "b82a6e634c6e622bd90eacedc2850b87a657bb64d5cd083cc3a4d61b989be14c",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 34,
+      "title": "第34章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0034.md",
+      "characters": 50917,
+      "sha256": "452c6974512be6bba66e6f9561fe9720cc66c270aafe2ac6b99c735cbefe4dee",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 35,
+      "title": "第35章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0035.md",
+      "characters": 23419,
+      "sha256": "04b32cb6bce21dccdf82b4e4c32e3f7f3a3aad506ac81c5baee579ef150690cc",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 36,
+      "title": "第36章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0036.md",
+      "characters": 21134,
+      "sha256": "90e1710a6ab284e9cd3ebc4f49d3a99b23743c671318592f96591c2eb8e3f3d2",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 37,
+      "title": "第37章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0037.md",
+      "characters": 40243,
+      "sha256": "68e55b5de0f6dfa28821b7f6dbc6a8fe0540a56fd25a6303a3c3dcd32a78c547",
+      "detected_encoding": "utf-8-sig"
+    },
+    {
+      "index": 38,
+      "title": "第38章",
+      "source": "D:\\jianchang56\\storyline\\output\\jane.src.md",
+      "output_file": "chapters/0038.md",
+      "characters": 9741,
+      "sha256": "b3f43208badf973044a4d102a3ecad26b31ad2d631c2e4d99dfa22212854e92e",
+      "detected_encoding": "utf-8-sig"
+    }
+  ]
+}
