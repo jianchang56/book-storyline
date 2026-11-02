@@ -1,0 +1,338 @@
+{
+ "schema_version": 1,
+ "source": "output/zyf/_full_backup.md",
+ "source_type": "txt",
+ "chapter_detection": "text-headings",
+ "generated_at": "2026-11-02T02:41:27.779206+00:00",
+ "chapter_count": 41,
+ "chapters": [
+  {
+   "index": 1,
+   "title": "第1章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0001.md",
+   "characters": 6505,
+   "sha256": "1176ca30ad32287ce27204329b052e3323ddd71c95f9d4bf7fa1d65cc6cc7f3c"
+  },
+  {
+   "index": 2,
+   "title": "第2章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0002.md",
+   "characters": 14652,
+   "sha256": "25200b897ef5ffc851aacb9b12525bb426130c1b9273c92ea115504d1f043c42"
+  },
+  {
+   "index": 3,
+   "title": "第3章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0003.md",
+   "characters": 10449,
+   "sha256": "4613fa5710988e567c9b9e530b24a9d391bc74c2c0acd5d6559473a7d4f3d69a"
+  },
+  {
+   "index": 4,
+   "title": "第4章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0004.md",
+   "characters": 10953,
+   "sha256": "bbfcaf9efb2949a27460306039e0f6bb7585fcc58505878693ee757c0d91f4c5"
+  },
+  {
+   "index": 5,
+   "title": "第5章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0005.md",
+   "characters": 8461,
+   "sha256": "76c706bc59d52b2c3678bbea09298c80e8253f2095cbf504a153904858f1db0f"
+  },
+  {
+   "index": 6,
+   "title": "第6章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0006.md",
+   "characters": 9787,
+   "sha256": "2271d53103fd5e70bd5e8579b4ee741553a5fbf6aac74aea03793a247e423f2c"
+  },
+  {
+   "index": 7,
+   "title": "第7章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0007.md",
+   "characters": 9085,
+   "sha256": "d8c939f69c14dde4a5fb2f301b2e1c2d30d1b1a32fb08d8239c3277d924d8132"
+  },
+  {
+   "index": 8,
+   "title": "第8章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0008.md",
+   "characters": 13934,
+   "sha256": "f44bdd73991440ad59cb781876ce97997b5ace1a26cbcd00574a4d5aa52ff9d3"
+  },
+  {
+   "index": 9,
+   "title": "第9章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0009.md",
+   "characters": 8884,
+   "sha256": "988541fd9d6c5b7a4d0f7db1f84fb6205b5d53a3da4da32b8040e239d769a60a"
+  },
+  {
+   "index": 10,
+   "title": "第10章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0010.md",
+   "characters": 11226,
+   "sha256": "b31440a2a233d2574dab75bec2c5a7d496a498b7e48df4a91ad27c706800696b"
+  },
+  {
+   "index": 11,
+   "title": "第11章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0011.md",
+   "characters": 8909,
+   "sha256": "44d80efcc72e16c037a2717a886c24fe77766238993ee7b81def9edebea5694f"
+  },
+  {
+   "index": 12,
+   "title": "第12章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0012.md",
+   "characters": 9267,
+   "sha256": "69d9935cd3c06eb2e9d8422ae1c8f9de6b68666fcb399c69c45964312dae1ca2"
+  },
+  {
+   "index": 13,
+   "title": "第13章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0013.md",
+   "characters": 16791,
+   "sha256": "293a4589a70b50517f90800188683d7321e82bd05f03682569c53e084fb01dc1"
+  },
+  {
+   "index": 14,
+   "title": "第14章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0014.md",
+   "characters": 14717,
+   "sha256": "6f3814961c413306710f7b37795d83b15e60590baba2befbbb86771c094bd42c"
+  },
+  {
+   "index": 15,
+   "title": "第15章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0015.md",
+   "characters": 11458,
+   "sha256": "5da63fb03cf96bea35a480b9a5d129c6c756b5be36a1ebc71bd908ad224890bb"
+  },
+  {
+   "index": 16,
+   "title": "第16章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0016.md",
+   "characters": 9682,
+   "sha256": "893409f7b9d8607fdf2151d580a7a05dde43ef67570930bfac5eeae241bfd69a"
+  },
+  {
+   "index": 17,
+   "title": "第17章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0017.md",
+   "characters": 11077,
+   "sha256": "6bec3a16943dbe74819c208b4fb7bd5b99c02057a6628c2e65917817d357f814"
+  },
+  {
+   "index": 18,
+   "title": "第18章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0018.md",
+   "characters": 9718,
+   "sha256": "9ab6fc54439361e6dffd8bcbdbe211d49e168d40b009eb7394cb2d5c0eb73b13"
+  },
+  {
+   "index": 19,
+   "title": "第19章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0019.md",
+   "characters": 16333,
+   "sha256": "9d7556e681d0b777b017997ebce69f87b30165e2d33fd8fc65c5b0b8af088e74"
+  },
+  {
+   "index": 20,
+   "title": "第20章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0020.md",
+   "characters": 9531,
+   "sha256": "cb106166f4ca9bdcb67cb342f02c783024d6267fddb10213a0c24a956d08c90d"
+  },
+  {
+   "index": 21,
+   "title": "第21章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0021.md",
+   "characters": 11279,
+   "sha256": "7b465d5f67cec1c82931b0c0f2cbcb9a636bfaffe63c2ea89a00ef9c2f192061"
+  },
+  {
+   "index": 22,
+   "title": "第22章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0022.md",
+   "characters": 9987,
+   "sha256": "be5e6f056dbfc376486addb26f0575a1cb9194f472fb094173cbe7b8f296d26d"
+  },
+  {
+   "index": 23,
+   "title": "第23章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0023.md",
+   "characters": 6422,
+   "sha256": "cbec496e25874517a6af237c23d9c4bd351c143df84a83a3a8ad566313a219a4"
+  },
+  {
+   "index": 24,
+   "title": "第24章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0024.md",
+   "characters": 13239,
+   "sha256": "cc61a004e0fa9660f61ba45362a01ca6ae8ab0f36f0d60d6136c29a437349e8d"
+  },
+  {
+   "index": 25,
+   "title": "第25章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0025.md",
+   "characters": 16411,
+   "sha256": "304036dbdd8de3af2a86104b85f8430720401664e6544f7641fce75edafa023d"
+  },
+  {
+   "index": 26,
+   "title": "第26章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0026.md",
+   "characters": 6152,
+   "sha256": "ec3d7ae9c1c47235df9700287bcb8df3b5bb812cd5827c4158ba254e0e59a75b"
+  },
+  {
+   "index": 27,
+   "title": "第27章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0027.md",
+   "characters": 14829,
+   "sha256": "6142d45578ff9d162c56ca13032d3e73981df09f0cdfb48e2902353bd260ded6"
+  },
+  {
+   "index": 28,
+   "title": "第28章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0028.md",
+   "characters": 11258,
+   "sha256": "9e6298ee91419dce76a0196381a73a06eff2f664f2acdfe857ba35edc7d725a0"
+  },
+  {
+   "index": 29,
+   "title": "第29章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0029.md",
+   "characters": 12347,
+   "sha256": "5a7e841c718342f032b75db0fa92f08011a3aa4c14dc2c382c6895fa98559983"
+  },
+  {
+   "index": 30,
+   "title": "第30章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0030.md",
+   "characters": 13678,
+   "sha256": "0958bc90cba7c8aa8c0d7e8cd7ca951273c12d08da9858b3d9867d4b408f6e10"
+  },
+  {
+   "index": 31,
+   "title": "第31章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0031.md",
+   "characters": 11816,
+   "sha256": "a64bb0f3ae9557a4dd6750d27a8c532feb5f90cebdc0b3c33de141ade48fff8c"
+  },
+  {
+   "index": 32,
+   "title": "第32章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0032.md",
+   "characters": 8138,
+   "sha256": "21515974ee02cdb9f2e98a5e12eeaa041946d8ef8fa0eb642009a56f3187b75b"
+  },
+  {
+   "index": 33,
+   "title": "第33章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0033.md",
+   "characters": 12148,
+   "sha256": "2baf61a9c1d02d982a2030a812531cfdfbcd6f342606eb3a5c07651a8672d656"
+  },
+  {
+   "index": 34,
+   "title": "第34章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0034.md",
+   "characters": 8125,
+   "sha256": "c25b08655842e6f7dcd5138b569be12727d42ccc197c3730e07c238b9555cfc8"
+  },
+  {
+   "index": 35,
+   "title": "第35章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0035.md",
+   "characters": 9419,
+   "sha256": "a024e3476436af3f05b78d509ba351b18eb0cc41fd0cd6c25c38b3f7bcf11fa9"
+  },
+  {
+   "index": 36,
+   "title": "第36章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0036.md",
+   "characters": 11774,
+   "sha256": "20110625d0ce6afecf16afcdccef1d0379204e6a7ac73a0a6624cbc55801a59b"
+  },
+  {
+   "index": 37,
+   "title": "第37章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0037.md",
+   "characters": 11247,
+   "sha256": "f0a68fcac7244fa2c23f68090ee48daaab0cd9ee04526e8e02563d5c46994722"
+  },
+  {
+   "index": 38,
+   "title": "第38章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0038.md",
+   "characters": 7434,
+   "sha256": "be0cff236d080e992bb150bfc106d35c892b9552f23a8293087216ca602b4b03"
+  },
+  {
+   "index": 39,
+   "title": "第39章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0039.md",
+   "characters": 8612,
+   "sha256": "8c6e8659bf1f64d6262e090b1d0f26d7c9c0c2dc8a90704dc1f8f508fc56b908"
+  },
+  {
+   "index": 40,
+   "title": "第40章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0040.md",
+   "characters": 6559,
+   "sha256": "2b0075b8c8d4d1d35c6cd77a4ff3c9e02245072a0f6746cb8a1dbcb848fd85ac"
+  },
+  {
+   "index": 41,
+   "title": "第41章",
+   "source": "output/zyf/_full_backup.md",
+   "output_file": "chapters/0041.md",
+   "characters": 6832,
+   "sha256": "ddedcf3ca3a9263a6776eb7913b947c2dcfbdd0071c56140f6083e5ef8872cf4"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "source": "output/chahuanv/chapters",
+ "source_type": "txt",
+ "chapter_detection": "text-headings",
+ "generated_at": "2026-11-02T02:25:39.263196+00:00",
+ "chapter_count": 27,
+ "chapters": [
+  {
+   "index": 1,
+   "title": "第1章",
+   "source": "output/chahuanv\\chapters\\0001.md",
+   "output_file": "chapters/0001.md",
+   "characters": 11805,
+   "sha256": "2a95b432744c923910fd836d13806fb0e42b2a11ddd3aca3c5356400001870fb"
+  },
+  {
+   "index": 2,
+   "title": "第2章",
+   "source": "output/chahuanv\\chapters\\0002.md",
+   "output_file": "chapters/0002.md",
+   "characters": 13074,
+   "sha256": "bb025a44abdcb43447b3f3219d2a4ad2e9d95543bdb31045fc945696686f9070"
+  },
+  {
+   "index": 3,
+   "title": "第3章",
+   "source": "output/chahuanv\\chapters\\0003.md",
+   "output_file": "chapters/0003.md",
+   "characters": 14035,
+   "sha256": "6ef690a189104fe43ad4a1b2cfec3169bdc550c5d9ef6be016a53b4da9e318c8"
+  },
+  {
+   "index": 4,
+   "title": "第4章",
+   "source": "output/chahuanv\\chapters\\0004.md",
+   "output_file": "chapters/0004.md",
+   "characters": 16899,
+   "sha256": "9cc014819c14e87e7b5e274596335392d89c3a9fb52b3eb5fd33674eae9387ad"
+  },
+  {
+   "index": 5,
+   "title": "第5章",
+   "source": "output/chahuanv\\chapters\\0005.md",
+   "output_file": "chapters/0005.md",
+   "characters": 15033,
+   "sha256": "1a780238c1607c7b4ecf1eec5d1357e0f96142d69f2166cba25dd22f4fb6bcdb"
+  },
+  {
+   "index": 6,
+   "title": "第6章",
+   "source": "output/chahuanv\\chapters\\0006.md",
+   "output_file": "chapters/0006.md",
+   "characters": 14481,
+   "sha256": "627580b84de640d996bbc89340ad0b2ac14b129be29d03b9b95f95a8f059abb4"
+  },
+  {
+   "index": 7,
+   "title": "第7章",
+   "source": "output/chahuanv\\chapters\\0007.md",
+   "output_file": "chapters/0007.md",
+   "characters": 19943,
+   "sha256": "765655cce8577facbb07ae0cf32a3b8961e39a32649b1578902276cb591807ca"
+  },
+  {
+   "index": 8,
+   "title": "第8章",
+   "source": "output/chahuanv\\chapters\\0008.md",
+   "output_file": "chapters/0008.md",
+   "characters": 12654,
+   "sha256": "036f826ce57ac1aa157740f70f310edb2cb6d22e9649026298f654c655a6feb7"
+  },
+  {
+   "index": 9,
+   "title": "第9章",
+   "source": "output/chahuanv\\chapters\\0009.md",
+   "output_file": "chapters/0009.md",
+   "characters": 18010,
+   "sha256": "41b30579eabf46f557b1ba5c6d455d88a602d98e04d5b4e90ea98c956c6405a3"
+  },
+  {
+   "index": 10,
+   "title": "第10章",
+   "source": "output/chahuanv\\chapters\\0010.md",
+   "output_file": "chapters/0010.md",
+   "characters": 19120,
+   "sha256": "17181a6dd2cdf84e86b616b8be716778e5f02208d63f81ab0f2bb899a9ec70f4"
+  },
+  {
+   "index": 11,
+   "title": "第11章",
+   "source": "output/chahuanv\\chapters\\0011.md",
+   "output_file": "chapters/0011.md",
+   "characters": 20319,
+   "sha256": "37048729b12645a4bf57973106ff5778df72e1e2e1b0993e8a857212068af721"
+  },
+  {
+   "index": 12,
+   "title": "第12章",
+   "source": "output/chahuanv\\chapters\\0012.md",
+   "output_file": "chapters/0012.md",
+   "characters": 16074,
+   "sha256": "d4c977d99fd3b19c2ea5d1804179b5aa91aceb962bc194f0dd78890ac686224d"
+  },
+  {
+   "index": 13,
+   "title": "第13章",
+   "source": "output/chahuanv\\chapters\\0013.md",
+   "output_file": "chapters/0013.md",
+   "characters": 20560,
+   "sha256": "adb6bb329006452f5ed924d19feef6a52a553ad4aca5ba3e283a4ae55363ce4c"
+  },
+  {
+   "index": 14,
+   "title": "第14章",
+   "source": "output/chahuanv\\chapters\\0014.md",
+   "output_file": "chapters/0014.md",
+   "characters": 19353,
+   "sha256": "7c940baf00ff97a146b63f509643af270ac799d880bb454b41409c5c4279fb09"
+  },
+  {
+   "index": 15,
+   "title": "第15章",
+   "source": "output/chahuanv\\chapters\\0015.md",
+   "output_file": "chapters/0015.md",
+   "characters": 13639,
+   "sha256": "3933466c1e993e926abefadb7645f9d53cf042ba0109f04d3b4a92e3e425582e"
+  },
+  {
+   "index": 16,
+   "title": "第16章",
+   "source": "output/chahuanv\\chapters\\0016.md",
+   "output_file": "chapters/0016.md",
+   "characters": 19688,
+   "sha256": "cddb2e620ef8b82c97a52d0e2c6a741859ac1e053745710b3a805ce2aaa37827"
+  },
+  {
+   "index": 17,
+   "title": "第17章",
+   "source": "output/chahuanv\\chapters\\0017.md",
+   "output_file": "chapters/0017.md",
+   "characters": 14881,
+   "sha256": "a009a263a4fc4aa12d857119f9ac4fc987680f15a10a8a38b8084ce56d66ffc7"
+  },
+  {
+   "index": 18,
+   "title": "第18章",
+   "source": "output/chahuanv\\chapters\\0018.md",
+   "output_file": "chapters/0018.md",
+   "characters": 15896,
+   "sha256": "e112130f0025621f094ca992be82968832055647f5e4f7c11349e7dcda438fbe"
+  },
+  {
+   "index": 19,
+   "title": "第19章",
+   "source": "output/chahuanv\\chapters\\0019.md",
+   "output_file": "chapters/0019.md",
+   "characters": 12556,
+   "sha256": "88cd0bd37e9fa020cd3cf58fc179920a29364eb23d4e305a8bab04156d49934e"
+  },
+  {
+   "index": 20,
+   "title": "第20章",
+   "source": "output/chahuanv\\chapters\\0020.md",
+   "output_file": "chapters/0020.md",
+   "characters": 11443,
+   "sha256": "a4696afb50aea44e28455acc0193688212c7757a574983349bee4e8c35d9c714"
+  },
+  {
+   "index": 21,
+   "title": "第21章",
+   "source": "output/chahuanv\\chapters\\0021.md",
+   "output_file": "chapters/0021.md",
+   "characters": 14926,
+   "sha256": "148f7f076600122b2d563cf9a23d3e535ed3fd71dc34d5557c251525384c8a2a"
+  },
+  {
+   "index": 22,
+   "title": "第22章",
+   "source": "output/chahuanv\\chapters\\0022.md",
+   "output_file": "chapters/0022.md",
+   "characters": 13910,
+   "sha256": "753a7086045dbf2c807ed220ae3931c3ebaa128ec6a7f06df59f41e16a250833"
+  },
+  {
+   "index": 23,
+   "title": "第23章",
+   "source": "output/chahuanv\\chapters\\0023.md",
+   "output_file": "chapters/0023.md",
+   "characters": 18173,
+   "sha256": "b2a71b33107cb85a3a9f88ef178c365904bfe356a7d700b877a8c01f12802b4f"
+  },
+  {
+   "index": 24,
+   "title": "第24章",
+   "source": "output/chahuanv\\chapters\\0024.md",
+   "output_file": "chapters/0024.md",
+   "characters": 22049,
+   "sha256": "c14188e9022ed7d556e9af2bb850982744ec0738044b24ea7e897f8ec78f3922"
+  },
+  {
+   "index": 25,
+   "title": "第25章",
+   "source": "output/chahuanv\\chapters\\0025.md",
+   "output_file": "chapters/0025.md",
+   "characters": 16054,
+   "sha256": "12abe7ba1afcaff0c2fee05f5acd27da97fbefea041592bb643d1d418fb0c3bc"
+  },
+  {
+   "index": 26,
+   "title": "第26章",
+   "source": "output/chahuanv\\chapters\\0026.md",
+   "output_file": "chapters/0026.md",
+   "characters": 26666,
+   "sha256": "3991dbe1a3c2af22ec3314c353662dcfc1875bfeb7ae4919bc4b9ef13d986c6c"
+  },
+  {
+   "index": 27,
+   "title": "第27章",
+   "source": "output/chahuanv\\chapters\\0027.md",
+   "output_file": "chapters/0027.md",
+   "characters": 17259,
+   "sha256": "42059242605643decac205985a4f8ac151f735311c376a3db3c6ae03a5d4a74f"
+  }
+ ]
+}

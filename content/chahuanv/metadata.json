@@ -2,15 +2,12 @@
   "slug": "chahuanv",
   "title": "茶花女",
   "author": "小仲马",
-  "era": "古典",
-  "subtitle": "一段凄美的悲剧爱情",
-  "description": "巴黎名妓玛格丽特与青年阿尔芒之间一段感人至深的爱情悲剧。玛格丽特为成全爱人家庭名誉牺牲自己，在孤独与误解中香消玉殒。",
-  "genres": [
-    "古典小说",
-    "爱情"
-  ],
-  "readingMinutes": 2,
-  "chapterCount": 1,
+  "era": "19世纪法国",
+  "subtitle": "她为他的家名牺牲了一切，却被当作贪图奢华而遭报复",
+  "description": "一八四七年巴黎，交际花玛格丽特·戈蒂埃去世后，债权人把她的公寓开放供人参观再拍卖。叙述者在会上争下一本《曼侬·莱斯科》，扉页题着阿尔芒·迪瓦尔的名字。阿尔芒随后讲出全部经过：两年前他在絮斯店门口初见玛格丽特，在杂耍剧院重逢，从一朵红茶花的约定开始交往。她变卖马匹首饰替自己还债，也不肯要他的钱；两人在布吉瓦尔同居，公爵因此断了供给。阿尔芒的父亲来到巴黎，先命令他离开，又求玛格丽特为女儿的前途作出牺牲。她写下分手信，回到旧日生活；阿尔芒以为她贪图奢华，做了奥林普的情人，送去五百法郎说这是你一夜的价钱。玛格丽特在病中写下日记，二月二十日死去，临终两三次喊他的名字。",
+  "genres": ["外国文学", "小说", "经典", "爱情"],
+  "readingMinutes": 33,
+  "chapterCount": 27,
   "coverTone": "rose",
   "publishedAt": "2026-07-20",
   "readingModes": [
@@ -18,19 +15,19 @@
       "id": "overview",
       "file": "00-overview.md",
       "title": "全书速览",
-      "readingMinutes": 1
+      "readingMinutes": 3
     },
     {
       "id": "journey",
       "file": "10-route.md",
       "title": "故事路线",
-      "readingMinutes": 1
+      "readingMinutes": 6
     },
     {
       "id": "complete",
       "file": "20-full.md",
       "title": "完整梗概",
-      "readingMinutes": 2
+      "readingMinutes": 33
     }
   ]
 }

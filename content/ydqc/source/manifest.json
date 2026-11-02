@@ -1,0 +1,541 @@
+{
+ "schema_version": 1,
+ "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+ "source_type": "txt",
+ "generated_at": "2026-07-15T04:00:13.456270+00:00",
+ "chapter_count": 59,
+ "chapters": [
+  {
+   "index": 1,
+   "title": "第1章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0001.md",
+   "characters": 4083,
+   "sha256": "58f313b44186d884f80fb9c0e98821e65fafaafb7ff44aac2421a8b14e056ab2",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 2,
+   "title": "第2章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0002.md",
+   "characters": 7125,
+   "sha256": "43c4ab12793e31b030cdedd4469c6a5b18a99d8cf59890549d08aca5daf92283",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 3,
+   "title": "第3章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0003.md",
+   "characters": 4073,
+   "sha256": "70166e5707737ff35242f1446a4eb240a4a99b636a31a00dc3357fb5fc3940db",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 4,
+   "title": "第4章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0004.md",
+   "characters": 7148,
+   "sha256": "245dfdc8fee9359890da4a4762876fa3f77663d907a6008a3f56022d725ee67d",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 5,
+   "title": "第5章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0005.md",
+   "characters": 8312,
+   "sha256": "3d830b015983a1b64b55a1f4422ca4719b339d926a5256f27893e81ba904d3d3",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 6,
+   "title": "第6章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0006.md",
+   "characters": 1621,
+   "sha256": "dcc3e6770f4e338ff909ae212dd8a2b9ceaa57d28d6b94007667f27bb4fac2c7",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 7,
+   "title": "第7章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0007.md",
+   "characters": 8505,
+   "sha256": "64bc24574eb90f13d2452e984777ac6c5ef5c72f520f716f67bf2129be9c80fc",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 8,
+   "title": "第8章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0008.md",
+   "characters": 9844,
+   "sha256": "11c9536dc4a27cd7bd627ca3ea840e0a0edfb8d5b8d609f6455ce215e1b5cf23",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 9,
+   "title": "第9章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0009.md",
+   "characters": 5784,
+   "sha256": "7fd78666aa48ee4fb517a339c96999662cde816d91e46fcbdc45ee774c72265b",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 10,
+   "title": "第10章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0010.md",
+   "characters": 5213,
+   "sha256": "284010fb9cd069abff0ca02d647276fa7416c856992531d5a5bfbf4da8fb4735",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 11,
+   "title": "第11章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0011.md",
+   "characters": 11151,
+   "sha256": "a7ddad7353654ac9307a3dedf1141b52c02359cb51d62edfe37f1e1733d4fe33",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 12,
+   "title": "第12章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0012.md",
+   "characters": 4291,
+   "sha256": "ed2a0a2da2163410c672687a396ca3e1ca3422014d0ea756d83db0d634e2db92",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 13,
+   "title": "第13章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0013.md",
+   "characters": 5771,
+   "sha256": "f28d0c9441b856d1685c6f24ab9535fb30a9b9c271dc539eb6aeee1ba0d2d08e",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 14,
+   "title": "第14章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0014.md",
+   "characters": 1625,
+   "sha256": "55f29f09bff61b3ad3e4cfe386809859202656f29fa98327b4838068f0d6c38f",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 15,
+   "title": "第15章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0015.md",
+   "characters": 9043,
+   "sha256": "031be137341ea7f42cc59de4ea530b76aa6fb1c855df01e61b582d40581d808a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 16,
+   "title": "第16章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0016.md",
+   "characters": 3673,
+   "sha256": "18dbce4139cd1d6064a7333279e36d29b28116af4ccc3a9260e481f140275be6",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 17,
+   "title": "第17章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0017.md",
+   "characters": 6849,
+   "sha256": "610280ae3650bf0140d5199e675d1f927a75568aab35702e2f9071362bc534ac",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 18,
+   "title": "第18章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0018.md",
+   "characters": 10353,
+   "sha256": "ac8d6e3404292de15148f96ca89fbce0b839d2b0612278892b0ac78da431a4ad",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 19,
+   "title": "第19章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0019.md",
+   "characters": 11758,
+   "sha256": "55a220c8d39a103998d5e4f293bdcbb76e8f8be475c5da000d8216d3f1d280b2",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 20,
+   "title": "第20章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0020.md",
+   "characters": 6518,
+   "sha256": "a3bac1976a52a76d7443e1aeb44d804a19b241d97a20ab76ba0367292cfa0b0f",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 21,
+   "title": "第21章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0021.md",
+   "characters": 3668,
+   "sha256": "99c0839b0f4f876e036ef3169774b06e16bb06e612147f5b412c73d3c5bccf33",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 22,
+   "title": "第22章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0022.md",
+   "characters": 10052,
+   "sha256": "48746068145407e0089474515c26c204c953263bdc968e16aee9a9fb1fa35d87",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 23,
+   "title": "第23章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0023.md",
+   "characters": 6378,
+   "sha256": "9f3c18617cb8ee42bf03f88f21b1e6a5b00b195b3ca415acb7c0aeb07284689b",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 24,
+   "title": "第24章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0024.md",
+   "characters": 4916,
+   "sha256": "d6833f020f92722c7a5a8a3f9c995b6deb6ab018068284c4052ae74167740f79",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 25,
+   "title": "第25章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0025.md",
+   "characters": 5991,
+   "sha256": "eb13547a30272d71e549bf77946ccbe4a273dfa55fd2a1a02d74a265501fd5bd",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 26,
+   "title": "第26章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0026.md",
+   "characters": 5758,
+   "sha256": "7d162a58d7cec3ef11555426f92150cca6cc2847224e9329fc45f0fecd76152f",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 27,
+   "title": "第27章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0027.md",
+   "characters": 6075,
+   "sha256": "4808166f4293e2ff3a31aceb7113ffb4b217805611215a84c95ccb30b8e7b933",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 28,
+   "title": "第28章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0028.md",
+   "characters": 4779,
+   "sha256": "21c7a003fb2e034b8ffedf479b50e30f1486d1c3ce26ef30990b913a68b21b72",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 29,
+   "title": "第29章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0029.md",
+   "characters": 10063,
+   "sha256": "3157f4c5ca7e41162371e969d3b19f30e05e12ac67bfaf0fc21196b4b67bdeb1",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 30,
+   "title": "第30章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0030.md",
+   "characters": 6849,
+   "sha256": "7462cb0e46014f6d18d7baed1209a47472ef9566d0690e68b3a96bccfc54a469",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 31,
+   "title": "第31章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0031.md",
+   "characters": 4614,
+   "sha256": "73c464f8d535e4b87dd1994fa01dd373c2e25d380be77f0b9b8bf44177dd694a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 32,
+   "title": "第32章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0032.md",
+   "characters": 4663,
+   "sha256": "8de4ea4493119f89381085db4f3f5b58e52980f5b6d023323032890582d07f5a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 33,
+   "title": "第33章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0033.md",
+   "characters": 5624,
+   "sha256": "9d0107afb586bd3a0b861be312b8f91695045fd0685d43ba6f05aff6d5889dac",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 34,
+   "title": "第34章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0034.md",
+   "characters": 4660,
+   "sha256": "4728f2fb9b81150817548a3aa7b9ad4c3e16479ab1f5d8c37364708c5c7ffe37",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 35,
+   "title": "第35章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0035.md",
+   "characters": 6077,
+   "sha256": "57617e4a60102ae73e7c11e93200dd84512ff6256816dd5499d7dc19447969e6",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 36,
+   "title": "第36章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0036.md",
+   "characters": 5110,
+   "sha256": "2ee2ca19f6152c721fc48ecbde5aad73fcfee877c318e0a13c16921a7f233f2a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 37,
+   "title": "第37章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0037.md",
+   "characters": 5527,
+   "sha256": "6fd89400af5a48e6f5a99430b923d354328a0a3a5c0a2210f0c27d72aae5ed43",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 38,
+   "title": "第38章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0038.md",
+   "characters": 10022,
+   "sha256": "32d3fa4e6dc2e0a2faa534598dca3b7ab094a61a751cb568c18bb6717239c0df",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 39,
+   "title": "第39章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0039.md",
+   "characters": 9519,
+   "sha256": "7542bd21db4e6ca8e8743456b07e375a30d20e15004478bbf28a63321715b470",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 40,
+   "title": "第40章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0040.md",
+   "characters": 10618,
+   "sha256": "b81432aa3781d3914be3a64e90f72d57149db9c7412699b29799ed4d47d5e2ef",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 41,
+   "title": "第41章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0041.md",
+   "characters": 4498,
+   "sha256": "c20052514e595a580d87707fdd59299ddbfa59f194d89e2a15c7ffeb99b948a9",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 42,
+   "title": "第42章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0042.md",
+   "characters": 6006,
+   "sha256": "0697f5e57d40950298ad510e42721c5c9bcdfc7dad705b932ed72f279f7e0a7b",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 43,
+   "title": "第43章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0043.md",
+   "characters": 4177,
+   "sha256": "04cc372196d489687e9e28942a6c09f942f9e1a5e160eb95301ca3211564d060",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 44,
+   "title": "第44章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0044.md",
+   "characters": 5977,
+   "sha256": "22c511ed534d80d632e3d95c19497adaa8ef94a6ac1ac9157607a766b413f67c",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 45,
+   "title": "第45章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0045.md",
+   "characters": 5998,
+   "sha256": "c7752343baf8f748595492c9003b3e29602eaa04d31717e593bc2ce82d5e13f7",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 46,
+   "title": "第46章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0046.md",
+   "characters": 6103,
+   "sha256": "28b32a551d08d99899119034c64f658f670e9fb3a5d1c0fa137088bc8ae2f713",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 47,
+   "title": "第47章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0047.md",
+   "characters": 5230,
+   "sha256": "74155b8f5e81d76187d3c08e597fb53415d934bb8882f108f783303242cfbd72",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 48,
+   "title": "第48章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0048.md",
+   "characters": 5870,
+   "sha256": "98c118c9f6530431a0e87de8c5cce06611cd6dc559103c36d47d390b9b6fb800",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 49,
+   "title": "第49章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0049.md",
+   "characters": 7196,
+   "sha256": "8a525c2d59abedde4db6c11b6b2bd8ceae758ceb5412e6e06a050f70e53bdf5c",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 50,
+   "title": "第50章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0050.md",
+   "characters": 3191,
+   "sha256": "849d65fe9fc33e290c904a7115903af463d8c2a5bf48e61dcf4b957e12689a88",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 51,
+   "title": "第51章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0051.md",
+   "characters": 6195,
+   "sha256": "6d26cdfdb38b9a5492966c1cc07d9ef647647de26801b73e6de4fe82870c30b9",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 52,
+   "title": "第52章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0052.md",
+   "characters": 4082,
+   "sha256": "96fc0a2e05e60cfab9b5ecb0f6941a1bf3e9b1d01f325478d8eb4fdb29eaad5e",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 53,
+   "title": "第53章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0053.md",
+   "characters": 10229,
+   "sha256": "b5eee059c5b555232e64158c9b2685cc5f218be9053598aadeed25db450a7176",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 54,
+   "title": "第54章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0054.md",
+   "characters": 11412,
+   "sha256": "342dd201a6369074f96021d1da1ad9c3485484a8c646c44a00f04f14e9fe1af8",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 55,
+   "title": "第55章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0055.md",
+   "characters": 5720,
+   "sha256": "d4915ab1aa34cf3962b4819d9dbb8ef6daa31ddf12d0daa8b60bee7b79ebbfed",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 56,
+   "title": "第56章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0056.md",
+   "characters": 4361,
+   "sha256": "4b18a974a6fd089e0c88f4be714d5adfeb2b710521c8b061e2be084ebd71a0b1",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 57,
+   "title": "第57章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0057.md",
+   "characters": 9632,
+   "sha256": "ce86cae840c69a5a7efe78984f8d34dc2b3cfa46c7ddcdac8090a87b9e807f5c",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 58,
+   "title": "第58章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0058.md",
+   "characters": 6198,
+   "sha256": "69a302c286c6ae681ff443c206e8b8418357e136c0ff77045ce648d1ab69506a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 59,
+   "title": "第59章",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\远大前程.txt",
+   "output_file": "chapters/0059.md",
+   "characters": 3092,
+   "sha256": "5e865d10a6b168ccf386f3388e1dbe9a754ed8ac2cf38280b76af918fae74457",
+   "detected_encoding": "gb18030"
+  }
+ ],
+ "chapter_detection": "text-headings"
+}

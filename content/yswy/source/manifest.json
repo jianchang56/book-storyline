@@ -1,0 +1,504 @@
+{
+ "schema_version": 1,
+ "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+ "source_type": "txt",
+ "generated_at": "2026-07-15T04:00:13.014667+00:00",
+ "chapter_count": 55,
+ "chapters": [
+  {
+   "index": 1,
+   "title": "第1章　桐壶",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0001.md",
+   "characters": 11079,
+   "sha256": "28090c6b3b6ea52bb97dd9adde19e29d081105e86f3521e855cf1f386afd81ba",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 2,
+   "title": "第2章　帚木",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0002.md",
+   "characters": 20481,
+   "sha256": "520f1a2360a9a1777a553fdac59c3d374ad7f68acdff056250ab4083a57a3e88",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 3,
+   "title": "第3章　空蝉",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0003.md",
+   "characters": 5115,
+   "sha256": "4642d49842b65ff91c943666ba29f37a4d50b79e8875cd6331d6449402e22892",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 4,
+   "title": "第4章　夕颜",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0004.md",
+   "characters": 19499,
+   "sha256": "36371b02c83bd8bc990f2e7c6dabc08b3379f2f377952e883aedbbd6355af4cc",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 5,
+   "title": "第5章　若紫",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0005.md",
+   "characters": 18553,
+   "sha256": "794c55f1d65946adc3a328e710fe342935d8b26c1d2155019521f3c82776f391",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 6,
+   "title": "第6章　末摘花",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0006.md",
+   "characters": 13643,
+   "sha256": "020ab2645758f219e61e52c863daf6ccabbf77b21ab170474cd01bc316620d5a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 7,
+   "title": "第7章　红叶贺",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0007.md",
+   "characters": 12277,
+   "sha256": "9990786413025ce1337fea04e46ebbaa6745db8dfb517358ff539fa6fc954e5a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 8,
+   "title": "第8章　花宴",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0008.md",
+   "characters": 4854,
+   "sha256": "14714c8d32548742bdd5adfee8e11d8317dc7c34abe93fc5ef5f01be553e9f8e",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 9,
+   "title": "第9章　葵",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0009.md",
+   "characters": 18037,
+   "sha256": "2f82ec8052e2ea108026eb38a0e2d95d4b1aa183fa28f584e4b14871aa2efdeb",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 10,
+   "title": "第10章　贤木",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0010.md",
+   "characters": 18671,
+   "sha256": "19b03b36b27434c9882f526e8209652df6d4133d62c231e49ffcbc231f7db420",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 11,
+   "title": "第11章　花散里",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0011.md",
+   "characters": 1557,
+   "sha256": "cb2b9bc9be05db9eab717771e7d2689bc07f6a4ca658c21ebd4805a59f8a2c87",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 12,
+   "title": "第12章　须磨",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0012.md",
+   "characters": 16042,
+   "sha256": "d9c9fc3ed4efd6ca4b782ed492333e3193ffc1fde3fb9d87ad641ed758a88874",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 13,
+   "title": "第13章　明石",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0013.md",
+   "characters": 14024,
+   "sha256": "03ca5201f484bf613b6e31f6415395afd395f2c0ea1e93751dfc996fcd3d9bbe",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 14,
+   "title": "第14章　澪标",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0014.md",
+   "characters": 11472,
+   "sha256": "082b9a3bcfd22acc2baa00f2f6f8f54b2217d3a249f9ac044f7e3f44bbe50cc6",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 15,
+   "title": "第15章　蓬生",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0015.md",
+   "characters": 8411,
+   "sha256": "45691fece353b53ff148f778a966ab2165d64f702fc39754b3f4746f5bf247c0",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 16,
+   "title": "第16章　关屋",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0016.md",
+   "characters": 1891,
+   "sha256": "f0a3df08a1c915bd3cb2d59d731a7c9613d7675067af1fcecfd409e241c89e43",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 17,
+   "title": "第17章　绘合",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0017.md",
+   "characters": 7355,
+   "sha256": "37bd6d7328635b38bcf7bc093bbd70d2973c5c8b67c6e5e442c7c52e7c2bc20c",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 18,
+   "title": "第18章　松风",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0018.md",
+   "characters": 8347,
+   "sha256": "ab032f4245794a54ee980922f64a4b3a5a309025359f5b84c090b781155be147",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 19,
+   "title": "第19章　薄云",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0019.md",
+   "characters": 11317,
+   "sha256": "acc868e00a5176a769883250760a723a05b9a167d8300268fc2e63eb0ab50f79",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 20,
+   "title": "第20章　朝颜",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0020.md",
+   "characters": 8110,
+   "sha256": "f9004b06f6dda8f57e55b1c9c693c39f4fc301bd61b3226790c334cf659c9f44",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 21,
+   "title": "第21章　少女",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0021.md",
+   "characters": 18214,
+   "sha256": "5d94b4351dd0be4bfa9a8cfa24910e09bd06f5d1baf389e73a4c81b9a1eb5827",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 22,
+   "title": "第22章　玉鬘",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0022.md",
+   "characters": 15693,
+   "sha256": "b75564b20dbdb30f2f4c443ad428bd4ffef04b4c6dab2b4a1a9043888fc7ab1b",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 23,
+   "title": "第23章　初音",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0023.md",
+   "characters": 5566,
+   "sha256": "03c45865e4c82429b233d51e6edb9f99581b455653e1b23ef5c69f4e02898723",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 24,
+   "title": "第24章　胡蝶",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0024.md",
+   "characters": 7830,
+   "sha256": "1967cec38078a1fc2f2f79fd2cb301e32c20fa906eb453982ded648d3acb3f12",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 25,
+   "title": "第25章　萤",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0025.md",
+   "characters": 5876,
+   "sha256": "e0606a6ca790b5e8a147bb8f1e49272387a0e2d959706b90ef6eabe3d0f8a8bc",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 26,
+   "title": "第26章　常夏",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0026.md",
+   "characters": 7461,
+   "sha256": "9a7aeaca7ce2cdb3b3bb888d7cdf0bd74067119c66ce16f23f015a58cb6188f4",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 27,
+   "title": "第27章　篝火",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0027.md",
+   "characters": 1321,
+   "sha256": "632c393b7b2cb2af98b5087741b9145fd9c9b455c40a85c48ee99c5bed0c49e9",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 28,
+   "title": "第28章　野分",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0028.md",
+   "characters": 6488,
+   "sha256": "d38a258a6b60157d45c4f1357224e77964b261fca73792ce07faa7f25b65ae77",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 29,
+   "title": "第29章　行幸",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0029.md",
+   "characters": 9558,
+   "sha256": "dc27ad034d75846ec1fbe5e2988f08a64fa6dd4818d527e8226a97d0aa203cee",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 30,
+   "title": "第30章　藤袴",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0030.md",
+   "characters": 5013,
+   "sha256": "1881f409f580764b8cce1352fb588069b855f23b9717ca3580d1534f5b2cb007",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 31,
+   "title": "第31章　真木柱",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0031.md",
+   "characters": 13605,
+   "sha256": "8c1edd54c8d77e7a24fcd2636d9b21504742ceed8b3a50241a37a3f594a333ab",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 32,
+   "title": "第32章　梅枝",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0032.md",
+   "characters": 7020,
+   "sha256": "520b8c27c1b6cca9b95fb26609a7c330073efb3f4f30349d0907e55a480150a7",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 33,
+   "title": "第33章　藤里叶",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0033.md",
+   "characters": 9634,
+   "sha256": "4c18318bb4c82a90b13d24c37503660f3c350119571928efcb769c4105c49c15",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 34,
+   "title": "第34章　若菜上",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0034.md",
+   "characters": 33205,
+   "sha256": "c798eb7d5c10373b4b2532f0d65313d96d45b1cc72af657a2a65ad3012e2974a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 35,
+   "title": "第35章　若菜下",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0035.md",
+   "characters": 33071,
+   "sha256": "0a307fc8d11470706b917bd35e65ff9171087cf9ba1c92a84ddc812de99d1135",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 36,
+   "title": "第36章　柏木",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0036.md",
+   "characters": 12127,
+   "sha256": "513243decf57912bd4b14e1a8375f45290e0307c4956fa52786de8ffadfc2f53",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 37,
+   "title": "第37章　横笛",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0037.md",
+   "characters": 5681,
+   "sha256": "a3888fcafc65c43d19e040bf69750c1f37ed9c0553a0dfb83176f16bf30c1e9a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 38,
+   "title": "第38章　铃虫",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0038.md",
+   "characters": 4947,
+   "sha256": "4226a2591b2e9248306349c412f0718d20a94fc52866610bb5f0f1bc7ad08c01",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 39,
+   "title": "第39章　夕雾",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0039.md",
+   "characters": 24055,
+   "sha256": "4077cdb91dc06c7fdf7070b9b6f69b6991e124f64f31ba67f9b6222065dbe623",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 40,
+   "title": "第40章　御法",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0040.md",
+   "characters": 6538,
+   "sha256": "e863161cb40f0bb8e63f155604e0d46d7e217d75428beb9fefab8052a90a3181",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 41,
+   "title": "第41章　幻",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0041.md",
+   "characters": 7797,
+   "sha256": "d0d46f32c04d58d2fe310bf64c1922f73b68d7f61eba2895d595433e98965322",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 42,
+   "title": "第42章　云隐",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0042.md",
+   "characters": 196,
+   "sha256": "691b941603bda7a6b8bd4135845da9d964c01fc3364efae0d81cfa91691cc42f",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 43,
+   "title": "第43章　匂宫",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0043.md",
+   "characters": 4332,
+   "sha256": "fb629a676674084494df74535ca495c239ee3304d85f5f4e8449641248c2a83a",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 44,
+   "title": "第44章　红梅",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0044.md",
+   "characters": 4919,
+   "sha256": "eaf696c9e2466fe0b34feb6e308e2e2b478cb53fc90a0e04ec4bbc7b05ec7914",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 45,
+   "title": "第45章　竹河",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0045.md",
+   "characters": 16173,
+   "sha256": "7ce9d172aa7e7b2bda0f1d1c5b445dc6aeb57bf70caba60e1125333173c65247",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 46,
+   "title": "第46章　桥姬",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0046.md",
+   "characters": 14037,
+   "sha256": "329f8aa8f85cb46c6cceb4dd40136f5192b5a7812c504b7c854713fed22b045f",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 47,
+   "title": "第47章　椎本",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0047.md",
+   "characters": 14636,
+   "sha256": "6e141f8d44e4d6ed67d97e6c2461463848443fd06082366fe2779128e22d30c0",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 48,
+   "title": "第48章　总角",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0048.md",
+   "characters": 31604,
+   "sha256": "2360303a8d7c3b9bef6864962423b913222c416351e679edc87223f4dc4f97b2",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 49,
+   "title": "第49章　早蕨",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0049.md",
+   "characters": 6838,
+   "sha256": "e3c5fe1300c2e96ec27ef0a0743aa36bc8a8c9a90ba05daab6c679fbbcd6f923",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 50,
+   "title": "第50章　宿木",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0050.md",
+   "characters": 33072,
+   "sha256": "3b38ad369538fb32c1e01cecb26c9af36c682a525e188851e7246a186802da4f",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 51,
+   "title": "第51章　东屋",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0051.md",
+   "characters": 24788,
+   "sha256": "d7194de9a56ebab9b610ce29ca54cc8c7062f6af72f97c63846993ba66d0ea71",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 52,
+   "title": "第52章　浮舟",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0052.md",
+   "characters": 27078,
+   "sha256": "96b83e76b3d67d2266270e4ed3db0762020ac666407d30ca6168fb51a8dc2ad2",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 53,
+   "title": "第53章　蜻蛉",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0053.md",
+   "characters": 21474,
+   "sha256": "3a21e79e56e11f17f3a01fb711663ccd018aa1f7e450d426740e2edfe2b282c5",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 54,
+   "title": "第54章　手习",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0054.md",
+   "characters": 25750,
+   "sha256": "d83c2ddafee14469ce288b08f9d7ad46067ea46061dce3a7f177621ccd63097c",
+   "detected_encoding": "gb18030"
+  },
+  {
+   "index": 55,
+   "title": "第55章　梦浮桥",
+   "source": "G:\\BaiduNetdiskDownload\\名著\\源氏物语.txt",
+   "output_file": "chapters/0055.md",
+   "characters": 6921,
+   "sha256": "9f06fbe632f1de8ebc28b79777b656b76691a9f5bcbf9b3816310d481ffdc37a",
+   "detected_encoding": "gb18030"
+  }
+ ]
+}

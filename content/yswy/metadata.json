@@ -1,1 +1,33 @@
-{"slug":"yswy","title":"源氏物语","author":"紫式部","era":"古典","subtitle":"他追逐了一辈子的东西叫\"不可能之爱\"——正因为得不到，他才那么想要","description":"平安时代，桐壶天皇的皇子降为臣籍赐姓源氏。源氏公子容貌绝伦、情场放纵，却始终无法摆脱对继母藤壶的禁忌之爱。他在荣华巅峰中走向虚空，在紫姬死后出家而逝。后半部转向薰君与宇治众女子的悲剧。紫式部用一生写下了世界上最早的长篇小说。","genres":["古典小说","爱情","经典"],"readingMinutes":3,"chapterCount":6,"coverTone":"plum","publishedAt":"2026-07-15","readingModes":[{"id":"overview","file":"00-overview.md","title":"全书速览","readingMinutes":2},{"id":"journey","file":"10-route.md","title":"故事路线","readingMinutes":1},{"id":"complete","file":"20-full.md","title":"完整梗概","readingMinutes":3}]}
+{
+  "slug": "yswy",
+  "title": "源氏物语",
+  "author": "紫式部",
+  "era": "平安时代",
+  "subtitle": "五十五帖，从桐壶更衣之死到宇治川畔那封不肯相认的信",
+  "description": "桐壶更衣独得天皇专宠而招众妃嫉恨，生下皇子后病亡。皇子赐姓源氏降为臣籍，恋慕酷似生母的藤壶女御，与藤壶私通生下一子即后来的冷泉帝，此事压在他心头一生。他在平安京的帘幕间往来于空蝉、夕颜、六条御息所、末摘花诸女之间，又在北山抱回幼女紫儿亲自抚养。葵姬死于生魂作祟，藤壶削发为尼，源氏因胧月夜之事流放须磨，娶明石姬。回京后他执掌朝政，修建六条院安置诸夫人；紫姬病逝后，《云隐》一帖只有题名而无正文，他的死留作空白。后半部主角转为薰君与匂宫，薰在宇治爱上八亲王之女大君，又把酷似大君的浮舟藏在山庄，浮舟夹在薰与匂宫之间投川自尽，被救起后削发为尼，始终不肯与薰相认。",
+  "genres": ["日本文学", "古典小说", "爱情", "经典"],
+  "readingMinutes": 52,
+  "chapterCount": 55,
+  "coverTone": "plum",
+  "publishedAt": "2026-07-15",
+  "readingModes": [
+    {
+      "id": "overview",
+      "file": "00-overview.md",
+      "title": "全书速览",
+      "readingMinutes": 2
+    },
+    {
+      "id": "journey",
+      "file": "10-route.md",
+      "title": "故事路线",
+      "readingMinutes": 7
+    },
+    {
+      "id": "complete",
+      "file": "20-full.md",
+      "title": "完整梗概",
+      "readingMinutes": 52
+    }
+  ]
+}
