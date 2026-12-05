@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.4/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "files": {
     "includes": [
       "**",
@@ -9,6 +9,9 @@
       "!work",
       "!output",
       "!content/*/metadata.json",
+      "!content/*/source/manifest.json",
+      "!**/*.md",
+      "!.workbuddy",
       "!public/search-index.json"
     ]
   },
